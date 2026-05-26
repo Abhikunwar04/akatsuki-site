@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+
+html,
+body,
+* {
+  cursor: url('/a.png') 4 4, auto;
+}
+body {
+  background: #000000;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #8b0000;
+  color: white;
+}
+
+/* MINIMAL CINEMATIC GLITCH */
+
+.cinematic-glitch {
+  position: relative;
+  text-shadow:
+    0 0 10px rgba(255,255,255,0.08),
+    0 0 30px rgba(139,0,0,0.25);
+  animation: cinematicGlitch 6s infinite;
+}
+
+.cinematic-glitch::before,
+.cinematic-glitch::after {
+  content: 'Pain';
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cinematic-glitch::before {
+  color: rgba(255,0,0,0.18);
+  transform: translateX(2px);
+}
+
+.cinematic-glitch::after {
+  color: rgba(255,255,255,0.12);
+  transform: translateX(-2px);
+}
+
+@keyframes cinematicGlitch {
+  0%, 92%, 100% {
+    transform: translate(0);
+  }
+
+  93% {
+    transform: translate(-1px, 0);
+  }
+
+  94% {
+    transform: translate(1px, 0);
+  }
+
+  95% {
+    transform: translate(-2px, 1px);
+  }
+
+  96% {
+    transform: translate(2px, -1px);
+  }
+
+  97% {
+    transform: translate(0);
+  }
+}

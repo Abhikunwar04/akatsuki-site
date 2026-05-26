@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+* { cursor: none; }
+body {
+  background: #c0c0c0;
+  overflow-x: hidden;
+}
+::selection {
+  background: #8b0000;
+  color: white;
+}

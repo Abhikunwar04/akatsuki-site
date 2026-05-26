@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+html,
+body,
+* {
+  cursor: url('/akatsuki.cur'), auto;
+}
+body {
+  background: #000000;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #8b0000;
+  color: white;
+}
